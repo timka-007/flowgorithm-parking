@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="v1-rasrabotka"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-13 10:45:59 "/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLVEwQTVGNk87MjAyNi0xMi0xMzsiMTA6NDA6MjQgIjsyNjMx"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVEwQTVGNk87MjAyNi0xMi0xMzsiMTA6NDU6NTkgIjsxOzI3NTI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="hour" type="Integer" array="False" size=""/>
+            <declare name="minute" type="Integer" array="False" size=""/>
+            <declare name="fee" type="Integer" array="False" size=""/>
+            <input variable="minute"/>
+            <assign variable="hour" expression="0"/>
+            <while expression="hour * 60 &lt; minute">
+                <assign variable="hour" expression="hour + 1"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>
