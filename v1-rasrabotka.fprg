@@ -4,13 +4,14 @@
         <attribute name="name" value="v1-rasrabotka"/>
         <attribute name="authors" value="User"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-13 10:45:59 "/>
+        <attribute name="saved" value="2026-12-14 05:57:37 "/>
         <attribute name="created" value="VXNlcjtERVNLVE9QLVEwQTVGNk87MjAyNi0xMi0xMzsiMTA6NDA6MjQgIjsyNjMx"/>
-        <attribute name="edited" value="VXNlcjtERVNLVE9QLVEwQTVGNk87MjAyNi0xMi0xMzsiMTA6NDU6NTkgIjsxOzI3NTI="/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLVEwQTVGNk87MjAyNi0xMi0xNDsiMDU6NTc6MzcgIjsyOzI3NTc="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
+            <output expression="&quot;&#1042;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1074;&#1088;&#1077;&#1084;&#1103;&quot;" newline="True"/>
             <declare name="hour" type="Integer" array="False" size=""/>
             <declare name="minute" type="Integer" array="False" size=""/>
             <declare name="fee" type="Integer" array="False" size=""/>
@@ -19,6 +20,8 @@
             <while expression="hour * 60 &lt; minute">
                 <assign variable="hour" expression="hour + 1"/>
             </while>
+            <assign variable="fee" expression="hour * 3000"/>
+            <output expression="&quot;&#1057; &#1074;&#1072;&#1089; &quot; &amp; fee" newline="True"/>
         </body>
     </function>
 </flowgorithm>
